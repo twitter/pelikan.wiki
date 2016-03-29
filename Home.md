@@ -1,5 +1,5 @@
 Welcome to the pelikan wiki!
 
-FAQs
-Roadmap
+* FAQs
+* Roadmap
 
