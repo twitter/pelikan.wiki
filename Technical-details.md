@@ -7,3 +7,4 @@ We will release a series of blog posts discussing the design decisions made in o
 * Hash like a bird - using cuckoo hashing to achieve ultra-low metadata overhead
 * On predictability and large-scale deploy
 * Just-powerful-enough abstraction
+* Benchmark cache servers (with rpc-perf)
