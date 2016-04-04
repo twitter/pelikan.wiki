@@ -1,6 +1,6 @@
 We will release a series of blog posts discussing the design decisions made in our project. Here is a tentative list:
 
-* What is cache? - Improving performance and scalability in data centers
+* Production-ready caching in datacenters
 * A lesson from computer networks - thinking along control plane and data plane
 * Service assembly made easy - composable modules designed for production
 * Never stop - a simple, disciplined approach toward low latency
